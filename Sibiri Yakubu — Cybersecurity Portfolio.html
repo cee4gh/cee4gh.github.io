@@ -1,0 +1,662 @@
+<!DOCTYPE html>
+<!-- saved from url=(0075)file:///C:/Users/SIBIRI%20YAKUBU/Downloads/Sibiri%20Yakubu%20Portfolio.html -->
+<html lang="en"><head><meta http-equiv="Content-Type" content="text/html; charset=UTF-8">
+
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="color-scheme" content="light dark">
+<meta name="description" content="Sibiri Yakubu — SOC Analyst and cybersecurity professional in New York, NY. CompTIA Security+, ISC2 CC, Google Cybersecurity Professional Certificate. Microsoft Sentinel home lab, Nessus, KQL triage.">
+<link rel="icon" href="data:,">
+<title>Sibiri Yakubu — Cybersecurity Portfolio</title>
+<link rel="preconnect" href="https://fonts.googleapis.com/">
+<link rel="preconnect" href="https://fonts.gstatic.com/" crossorigin="">
+<link href="./Sibiri Yakubu — Cybersecurity Portfolio_files/css2" rel="stylesheet">
+<style>
+  :root{
+    --bg:#f3f5f4;
+    --bg-2:#e9edeb;
+    --surface:#ffffff;
+    --surface-2:#eef2f0;
+    --ink:#111a1e;
+    --ink-2:#3d4c52;
+    --ink-3:#63737a;
+    --line:#d3dbd7;
+    --accent:#0b6e5d;
+    --accent-ink:#ffffff;
+    --accent-soft:#dcefe9;
+    --navy:#10222e;
+    --navy-ink:#e8f0ee;
+    --code-bg:#0d181f;
+    --code-ink:#cfe6de;
+    --code-dim:#7fa396;
+    --amber:#9a6a12;
+    --amber-soft:#f6ead0;
+    --radius:14px;
+    --shadow:0 1px 2px rgba(16,34,46,.06),0 10px 30px -18px rgba(16,34,46,.28);
+  }
+  @media (prefers-color-scheme: dark){
+    :root{
+      --bg:#0b1114;
+      --bg-2:#0e1519;
+      --surface:#131d22;
+      --surface-2:#18262c;
+      --ink:#e9f0ee;
+      --ink-2:#b7c6c1;
+      --ink-3:#84968f;
+      --line:#26363d;
+      --accent:#35c2a5;
+      --accent-ink:#06231c;
+      --accent-soft:#14352e;
+      --navy:#0e1d27;
+      --navy-ink:#e8f0ee;
+      --code-bg:#08131a;
+      --code-ink:#cfe6de;
+      --code-dim:#6f9487;
+      --amber:#e0aa3e;
+      --amber-soft:#2e2410;
+      --shadow:0 1px 2px rgba(0,0,0,.4),0 12px 32px -18px rgba(0,0,0,.7);
+    }
+  }
+  *{box-sizing:border-box}
+  html{scroll-behavior:smooth}
+  @media (prefers-reduced-motion: reduce){
+    html{scroll-behavior:auto}
+    *{animation:none!important;transition:none!important}
+  }
+  body{
+    margin:0;background:var(--bg);color:var(--ink);
+    font-family:"IBM Plex Sans",system-ui,-apple-system,"Segoe UI",sans-serif;
+    font-size:16.5px;line-height:1.6;-webkit-font-smoothing:antialiased;
+  }
+  a{color:var(--accent);text-decoration:none}
+  a:hover{text-decoration:underline}
+  ::selection{background:var(--accent);color:var(--accent-ink)}
+  .wrap{max-width:1080px;margin:0 auto;padding:0 20px}
+
+  /* ---------- top nav (section links only) ---------- */
+  .topbar{
+    position:sticky;top:0;z-index:50;
+    background:color-mix(in srgb,var(--bg) 88%,transparent);
+    backdrop-filter:blur(10px);-webkit-backdrop-filter:blur(10px);
+    border-bottom:1px solid var(--line);
+  }
+  .topbar .wrap{display:flex;align-items:center;gap:4px;min-height:52px;overflow-x:auto;scrollbar-width:none}
+  .topbar .wrap::-webkit-scrollbar{display:none}
+  .topbar a{
+    color:var(--ink-2);font-size:.92rem;font-weight:500;white-space:nowrap;
+    padding:10px 12px;min-height:44px;display:inline-flex;align-items:center;border-radius:8px;
+  }
+  .topbar a:hover{color:var(--ink);text-decoration:none;background:var(--surface-2)}
+  .topbar a.active{color:var(--accent)}
+  .topbar .spacer{flex:1}
+  .topbar a.cta{background:var(--navy);color:var(--navy-ink);font-weight:600}
+  .topbar a.cta:hover{background:var(--accent);color:var(--accent-ink)}
+
+  /* ---------- hero ---------- */
+  .hero{padding:64px 0 8px}
+  .hero-tag{
+    display:inline-flex;align-items:center;gap:9px;
+    font-family:"IBM Plex Mono",monospace;font-size:.82rem;font-weight:500;
+    color:var(--ink-2);border:1px solid var(--line);background:var(--surface);
+    padding:7px 14px;border-radius:999px;
+  }
+  .hero-tag .dot{width:8px;height:8px;border-radius:50%;background:var(--accent);flex:none}
+  h1{
+    font-family:"IBM Plex Serif",Georgia,serif;font-weight:700;
+    font-size:clamp(2.6rem,7vw,4.3rem);line-height:1.04;letter-spacing:-.01em;
+    margin:22px 0 6px;
+  }
+  .hero-role{
+    font-size:clamp(1.15rem,3vw,1.45rem);font-weight:600;color:var(--accent);margin:0 0 18px;
+  }
+  .hero-lede{max-width:44em;color:var(--ink-2);font-size:1.06rem;margin:0 0 28px}
+  .hero-lede strong{color:var(--ink)}
+  .hero-actions{display:flex;flex-wrap:wrap;gap:10px;margin-bottom:34px}
+  .btn{
+    display:inline-flex;align-items:center;gap:8px;min-height:46px;
+    padding:10px 18px;border-radius:10px;font-weight:600;font-size:.97rem;
+    border:1px solid var(--line);background:var(--surface);color:var(--ink);
+    cursor:pointer;font-family:inherit;
+  }
+  .btn:hover{text-decoration:none;border-color:var(--accent);color:var(--accent)}
+  .btn.primary{background:var(--navy);border-color:var(--navy);color:var(--navy-ink)}
+  .btn.primary:hover{background:var(--accent);border-color:var(--accent);color:var(--accent-ink)}
+  .btn svg{width:18px;height:18px;flex:none}
+  .hero-stats{
+    display:grid;grid-template-columns:repeat(4,1fr);gap:1px;
+    background:var(--line);border:1px solid var(--line);border-radius:var(--radius);
+    overflow:hidden;margin-bottom:14px;
+  }
+  .stat{background:var(--surface);padding:18px 18px 14px}
+  .stat b{display:block;font-family:"IBM Plex Serif",serif;font-size:1.55rem;line-height:1.1}
+  .stat span{font-size:.86rem;color:var(--ink-3)}
+  @media (max-width:640px){.hero-stats{grid-template-columns:1fr 1fr}}
+
+  /* ---------- sections ---------- */
+  section{padding:52px 0 6px}
+  .sec-head{display:flex;align-items:baseline;gap:14px;margin-bottom:22px}
+  .sec-head .num{font-family:"IBM Plex Mono",monospace;font-size:.85rem;color:var(--accent);font-weight:600}
+  h2{font-family:"IBM Plex Serif",Georgia,serif;font-size:clamp(1.55rem,4vw,2rem);margin:0;line-height:1.15}
+  .sec-sub{color:var(--ink-3);margin:4px 0 0;max-width:46em}
+
+  /* ---------- certifications ---------- */
+  .cert-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:14px}
+  @media (max-width:820px){.cert-grid{grid-template-columns:1fr}}
+  .cert{
+    background:var(--surface);border:1px solid var(--line);border-radius:var(--radius);
+    padding:22px;box-shadow:var(--shadow);display:flex;flex-direction:column;gap:6px;
+  }
+  .cert .issuer{font-family:"IBM Plex Mono",monospace;font-size:.78rem;color:var(--ink-3);text-transform:uppercase;letter-spacing:.08em}
+  .cert h3{margin:0;font-size:1.14rem;line-height:1.3}
+  .cert p{margin:0;color:var(--ink-2);font-size:.94rem}
+  .cert .status{margin-top:auto;padding-top:10px}
+  .chip{
+    display:inline-block;font-size:.78rem;font-weight:600;padding:4px 10px;border-radius:999px;
+    background:var(--accent-soft);color:var(--accent);
+  }
+  .chip.amber{background:var(--amber-soft);color:var(--amber)}
+
+  /* ---------- featured project ---------- */
+  .project{
+    background:var(--navy);color:var(--navy-ink);border-radius:20px;
+    padding:clamp(24px,4.5vw,44px);margin-top:6px;
+  }
+  .project .kicker{font-family:"IBM Plex Mono",monospace;font-size:.8rem;color:#8fd8c6;letter-spacing:.06em;text-transform:uppercase}
+  .project h3{font-family:"IBM Plex Serif",serif;font-size:clamp(1.5rem,4vw,2.1rem);margin:8px 0 10px;line-height:1.15}
+  .project p{color:#c3d4cf;max-width:52em;margin:0 0 14px}
+  .project p strong{color:#fff}
+  .flow{
+    display:flex;align-items:stretch;gap:0;flex-wrap:wrap;margin:26px 0 8px;
+  }
+  .flow .node{
+    flex:1 1 150px;background:rgba(255,255,255,.06);border:1px solid rgba(255,255,255,.16);
+    border-radius:12px;padding:14px 15px;min-width:140px;
+  }
+  .flow .node b{display:block;font-size:.95rem;color:#fff;line-height:1.3}
+  .flow .node span{font-size:.8rem;color:#9fb8b0;line-height:1.4;display:block;margin-top:3px}
+  .flow .arrow{
+    align-self:center;flex:0 0 auto;padding:0 7px;color:#8fd8c6;font-size:1.15rem;font-weight:700;
+  }
+  @media (max-width:760px){
+    .flow{flex-direction:column}
+    .flow .arrow{transform:rotate(90deg);padding:5px 0;margin:0 auto}
+  }
+  .proof{display:grid;grid-template-columns:repeat(3,1fr);gap:12px;margin:22px 0 6px}
+  @media (max-width:760px){.proof{grid-template-columns:1fr}}
+  .proof div{border-left:3px solid #35c2a5;padding:2px 0 2px 14px}
+  .proof b{display:block;color:#fff;font-size:.98rem}
+  .proof span{font-size:.87rem;color:#9fb8b0}
+  .codeblock{
+    background:var(--code-bg);border:1px solid rgba(255,255,255,.14);border-radius:12px;
+    margin:18px 0 0;overflow:hidden;
+  }
+  .codeblock header{
+    display:flex;align-items:center;gap:10px;padding:9px 14px;
+    border-bottom:1px solid rgba(255,255,255,.1);
+    font-family:"IBM Plex Mono",monospace;font-size:.78rem;color:var(--code-dim);
+  }
+  .codeblock header .spacer{flex:1}
+  .copy-btn{
+    font-family:"IBM Plex Mono",monospace;font-size:.76rem;font-weight:600;
+    background:transparent;border:1px solid rgba(255,255,255,.25);color:#cfe6de;
+    border-radius:7px;padding:6px 12px;min-height:36px;cursor:pointer;
+  }
+  .copy-btn:hover{border-color:#35c2a5;color:#8fd8c6}
+  .codeblock pre{
+    margin:0;padding:16px;overflow-x:auto;
+    font-family:"IBM Plex Mono",monospace;font-size:.86rem;line-height:1.65;color:var(--code-ink);
+  }
+  .project .repo-link{margin-top:22px}
+  .project .repo-link a{
+    display:inline-flex;align-items:center;gap:8px;min-height:46px;padding:10px 18px;
+    background:#fff;color:#10222e;border-radius:10px;font-weight:600;font-size:.95rem;
+  }
+  .project .repo-link a:hover{text-decoration:none;background:#8fd8c6}
+
+  /* ---------- other projects ---------- */
+  .proj-grid{display:grid;grid-template-columns:1fr 1fr;gap:14px}
+  @media (max-width:760px){.proj-grid{grid-template-columns:1fr}}
+  .proj-card{background:var(--surface);border:1px solid var(--line);border-radius:var(--radius);padding:22px;box-shadow:var(--shadow)}
+  .proj-card h3{margin:0 0 8px;font-size:1.08rem}
+  .proj-card p{margin:0 0 12px;color:var(--ink-2);font-size:.95rem}
+  .tags{display:flex;flex-wrap:wrap;gap:6px}
+  .tags span{font-family:"IBM Plex Mono",monospace;font-size:.74rem;background:var(--surface-2);border:1px solid var(--line);color:var(--ink-2);padding:3px 9px;border-radius:999px}
+
+  /* ---------- skills ---------- */
+  .skill-grid{display:grid;grid-template-columns:repeat(2,1fr);gap:14px}
+  @media (max-width:760px){.skill-grid{grid-template-columns:1fr}}
+  .skill-group{background:var(--surface);border:1px solid var(--line);border-radius:var(--radius);padding:22px}
+  .skill-group h3{margin:0 0 12px;font-size:1rem;display:flex;align-items:center;gap:10px}
+  .skill-group h3 .tick{width:9px;height:9px;background:var(--accent);border-radius:2px;flex:none}
+  .skill-group ul{margin:0;padding:0;list-style:none}
+  .skill-group li{padding:7px 0;border-top:1px solid var(--line);color:var(--ink-2);font-size:.95rem;display:flex;justify-content:space-between;gap:12px}
+  .skill-group li:first-child{border-top:none;padding-top:0}
+  .skill-group li b{color:var(--ink);font-weight:600;text-align:right;font-size:.9rem}
+
+  /* ---------- experience ---------- */
+  .timeline{border-left:2px solid var(--line);margin-left:6px}
+  .job{position:relative;padding:0 0 30px 28px}
+  .job:last-child{padding-bottom:6px}
+  .job::before{
+    content:"";position:absolute;left:-8px;top:7px;width:14px;height:14px;border-radius:50%;
+    background:var(--bg);border:3px solid var(--accent);
+  }
+  .job .when{font-family:"IBM Plex Mono",monospace;font-size:.8rem;color:var(--ink-3)}
+  .job h3{margin:3px 0 2px;font-size:1.1rem}
+  .job .org{color:var(--accent);font-weight:600;font-size:.95rem;margin:0 0 8px}
+  .job ul{margin:0;padding-left:18px;color:var(--ink-2)}
+  .job li{margin:4px 0;font-size:.96rem}
+
+  /* ---------- education / current ---------- */
+  .two-col{display:grid;grid-template-columns:1fr 1fr;gap:14px}
+  @media (max-width:760px){.two-col{grid-template-columns:1fr}}
+  .panel{background:var(--surface);border:1px solid var(--line);border-radius:var(--radius);padding:24px;box-shadow:var(--shadow)}
+  .panel h3{margin:0 0 8px;font-size:1.08rem}
+  .panel p{margin:0 0 10px;color:var(--ink-2);font-size:.96rem}
+  .panel p:last-child{margin-bottom:0}
+  .panel .degree{font-family:"IBM Plex Serif",serif;font-size:1.25rem;line-height:1.3;color:var(--ink)}
+
+  /* ---------- contact ---------- */
+  .contact-band{
+    background:var(--surface);border:1px solid var(--line);border-radius:20px;
+    padding:clamp(24px,4.5vw,40px);margin:52px 0 0;box-shadow:var(--shadow);
+  }
+  .contact-band h2{margin-bottom:8px}
+  .contact-band p{color:var(--ink-2);max-width:44em;margin:0 0 20px}
+  .contact-list{display:grid;grid-template-columns:repeat(2,1fr);gap:10px 26px}
+  @media (max-width:640px){.contact-list{grid-template-columns:1fr}}
+  .contact-list a,.contact-list .plain{
+    display:flex;align-items:center;gap:12px;min-height:48px;padding:8px 4px;
+    color:var(--ink);font-weight:500;border-bottom:1px solid var(--line);
+  }
+  .contact-list a:hover{color:var(--accent);text-decoration:none}
+  .contact-list .lbl{font-family:"IBM Plex Mono",monospace;font-size:.74rem;color:var(--ink-3);text-transform:uppercase;letter-spacing:.07em;width:74px;flex:none}
+  footer{padding:34px 0 46px;color:var(--ink-3);font-size:.88rem}
+  footer .wrap{display:flex;flex-wrap:wrap;gap:8px 22px;align-items:center}
+  .toast{
+    position:fixed;left:50%;bottom:22px;transform:translate(-50%,80px);
+    background:var(--navy);color:var(--navy-ink);padding:11px 20px;border-radius:999px;
+    font-size:.9rem;font-weight:500;opacity:0;transition:transform .25s ease,opacity .25s ease;z-index:99;
+    pointer-events:none;box-shadow:var(--shadow);
+  }
+  .toast.show{transform:translate(-50%,0);opacity:1}
+  .reveal{opacity:1;transform:none}
+  @media (max-width:640px){
+    .topbar .wrap{flex-wrap:wrap;overflow-x:visible;padding-top:6px;padding-bottom:6px;row-gap:2px}
+    .topbar .spacer{display:none}
+    .codeblock pre{white-space:pre-wrap;word-break:break-word}
+  }
+</style>
+</head>
+<body>
+
+<nav class="topbar" aria-label="Sections">
+  <div class="wrap">
+    <a href="file:///C:/Users/SIBIRI%20YAKUBU/Downloads/Sibiri%20Yakubu%20Portfolio.html#certifications" class="active">Certifications</a>
+    <a href="file:///C:/Users/SIBIRI%20YAKUBU/Downloads/Sibiri%20Yakubu%20Portfolio.html#project" class="">Sentinel Project</a>
+    <a href="file:///C:/Users/SIBIRI%20YAKUBU/Downloads/Sibiri%20Yakubu%20Portfolio.html#skills">Skills</a>
+    <a href="file:///C:/Users/SIBIRI%20YAKUBU/Downloads/Sibiri%20Yakubu%20Portfolio.html#experience">Experience</a>
+    <a href="file:///C:/Users/SIBIRI%20YAKUBU/Downloads/Sibiri%20Yakubu%20Portfolio.html#education">Education</a>
+    <span class="spacer"></span>
+    <a class="cta" href="file:///C:/Users/SIBIRI%20YAKUBU/Downloads/Sibiri%20Yakubu%20Portfolio.html#contact">Contact</a>
+  </div>
+</nav>
+
+<header class="hero">
+  <div class="wrap">
+    <span class="hero-tag"><span class="dot" aria-hidden="true"></span> Open to SOC Analyst roles · Weekends &amp; weekdays after 4pm ET</span>
+    <h1>Sibiri Yakubu</h1>
+    <p class="hero-role">SOC Analyst · Cybersecurity Professional</p>
+    <p class="hero-lede">
+      Cybersecurity professional in <strong>New York, NY</strong> with a B.S. in Computer Information
+      Systems (Cybersecurity) and hands-on SOC practice in a home lab I built myself — including a
+      working <strong>Microsoft Sentinel SIEM</strong> in Azure, connected to a Windows 10 virtual machine,
+      where I triage real security events with KQL. I also run credentialed <strong>Nessus</strong> scans,
+      teach cybersecurity awareness at my church in Queens, and build training questions with the
+      <strong>ISACA Global Volunteer Pool</strong>.
+    </p>
+    <div class="hero-actions">
+      <a class="btn primary" href="https://github.com/cee4gh" target="_blank" rel="noopener">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" aria-hidden="true"><circle cx="6" cy="5.5" r="2.4"></circle><circle cx="6" cy="18.5" r="2.4"></circle><circle cx="18" cy="7.5" r="2.4"></circle><path d="M6 7.9v8.2"></path><path d="M18 9.9c0 4.8-5.2 4.4-9.3 6.2"></path></svg>
+        github.com/cee4gh
+      </a>
+      <a class="btn" href="https://www.linkedin.com/in/sibiri-yakubu-485b6b27" target="_blank" rel="noopener">
+        <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M4.98 3.5C4.98 4.88 3.87 6 2.5 6S0 4.88 0 3.5 1.12 1 2.5 1s2.48 1.12 2.48 2.5ZM.24 8.16h4.52V23H.24V8.16Zm7.98 0h4.33v2.03h.06c.6-1.14 2.08-2.34 4.28-2.34 4.58 0 5.42 3.01 5.42 6.92V23h-4.52v-7.1c0-1.7-.03-3.88-2.37-3.88-2.37 0-2.73 1.85-2.73 3.76V23H8.22V8.16Z"></path></svg>
+        LinkedIn
+      </a>
+      <button class="btn" type="button" id="copyEmailBtn">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><rect x="3" y="5" width="18" height="14" rx="2"></rect><path d="m3 7 9 6 9-6"></path></svg>
+        Copy my email
+      </button>
+      <a class="btn" href="tel:+19294100247">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6A19.79 19.79 0 0 1 2.08 4.18 2 2 0 0 1 4.06 2h3a2 2 0 0 1 2 1.72c.13.96.36 1.9.7 2.81a2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45c.91.34 1.85.57 2.81.7A2 2 0 0 1 22 16.92Z"></path></svg>
+        929-410-0247
+      </a>
+    </div>
+    <div class="hero-stats" role="list" aria-label="Highlights">
+      <div class="stat" role="listitem"><b>3</b><span>Industry certifications held</span></div>
+      <div class="stat" role="listitem"><b>2020</b><span>B.S., Computer Information Systems — Cybersecurity</span></div>
+      <div class="stat" role="listitem"><b>4625</b><span>Event ID triaged live in my Sentinel lab</span></div>
+      <div class="stat" role="listitem"><b>2024–</b><span>ISACA Global Volunteer Pool contributor</span></div>
+    </div>
+  </div>
+</header>
+
+<main>
+  <!-- CERTIFICATIONS -->
+  <section id="certifications">
+    <div class="wrap reveal in">
+      <div class="sec-head"><span class="num">01</span><h2>Certifications</h2></div>
+      <div class="cert-grid">
+        <article class="cert">
+          <span class="issuer">CompTIA</span>
+          <h3>CompTIA Security+</h3>
+          <p>The core credential for SOC and security analyst work — threats, attacks, risk management, and incident response.</p>
+          <div class="status"><span class="chip">Held · Renewing via CertMaster CE</span></div>
+        </article>
+        <article class="cert">
+          <span class="issuer">ISC2</span>
+          <h3>Certified in Cybersecurity (CC)</h3>
+          <p>ISC2's entry-level certification covering security principles, access controls, network security, and security operations.</p>
+          <div class="status"><span class="chip">Held</span></div>
+        </article>
+        <article class="cert">
+          <span class="issuer">Google</span>
+          <h3>Google Cybersecurity Professional Certificate</h3>
+          <p>Hands-on training in SIEM tools, Linux, SQL, Python, and incident detection and response workflows.</p>
+          <div class="status"><span class="chip">Held</span></div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- FEATURED PROJECT -->
+  <section id="project">
+    <div class="wrap reveal in">
+      <div class="sec-head"><span class="num">02</span><h2>Featured project</h2></div>
+      <article class="project">
+        <span class="kicker">Microsoft Sentinel · Azure · KQL</span>
+        <h3>Microsoft Sentinel SIEM — Home Lab</h3>
+        <p>
+          I built a working SIEM from scratch: a <strong>Microsoft Sentinel</strong> workspace in Azure
+          (Log Analytics workspace <strong>home-lab-logs</strong>, resource group <strong>home-lab-rg</strong>,
+          East US, with a 1&nbsp;GB daily cap to control cost), connected to a <strong>Windows 10 VM
+          (Win10-Lab)</strong> running in VirtualBox on my own machine. The VM joins Azure through
+          <strong>Azure Arc</strong>, and the <strong>Azure Monitor Agent</strong> ships its Windows Security
+          Events to Sentinel under the data collection rule <strong>windows-events-rule</strong>.
+        </p>
+        <p>
+          To prove the pipeline end to end, I locked the VM and entered a wrong password three times,
+          then hunted the failed logins in Sentinel Logs with KQL — <strong>Event ID 4625</strong> — and
+          confirmed from the event detail that each failure was a wrong password
+          (<strong>SubStatus 0xC000006A</strong>). That is the same first triage step a SOC analyst takes
+          on a real shift: who tried, when, from which computer — and why it failed.
+        </p>
+
+        <div class="flow" aria-label="How logs flow from the virtual machine to Sentinel">
+          <div class="node"><b>Win10-Lab VM</b><span>Windows 10 in VirtualBox</span></div>
+          <span class="arrow" aria-hidden="true">→</span>
+          <div class="node"><b>Azure Arc</b><span>Onboards the VM into Azure</span></div>
+          <span class="arrow" aria-hidden="true">→</span>
+          <div class="node"><b>Azure Monitor Agent</b><span>Windows Security Events via AMA · DCR: windows-events-rule</span></div>
+          <span class="arrow" aria-hidden="true">→</span>
+          <div class="node"><b>Log Analytics</b><span>home-lab-logs · 1 GB daily cap</span></div>
+          <span class="arrow" aria-hidden="true">→</span>
+          <div class="node"><b>Microsoft Sentinel</b><span>KQL hunting &amp; triage</span></div>
+        </div>
+
+        <div class="proof">
+          <div><b>Logs confirmed flowing</b><span>SecurityEvent query returned live rows from the VM</span></div>
+          <div><b>3 failed logins found</b><span>My own intentional wrong-password attempts, by Event ID 4625</span></div>
+          <div><b>Reason identified</b><span>SubStatus 0xC000006A — wrong password, not a locked or expired account</span></div>
+        </div>
+
+        <div class="codeblock">
+          <header><span>KQL — check the log pipeline is alive</span><span class="spacer"></span>
+            <button class="copy-btn" type="button" data-copy="q1">Copy</button></header>
+          <pre id="q1">SecurityEvent
+| where TimeGenerated &gt; ago(1h)
+| take 10</pre>
+        </div>
+        <div class="codeblock">
+          <header><span>KQL — triage failed logins (Event ID 4625)</span><span class="spacer"></span>
+            <button class="copy-btn" type="button" data-copy="q2">Copy</button></header>
+          <pre id="q2">SecurityEvent
+| where EventID == 4625
+| where TimeGenerated &gt; ago(1h)
+| project TimeGenerated, Computer, Account, IpAddress, LogonType, SubStatus</pre>
+        </div>
+
+        <div class="repo-link">
+          <a href="https://github.com/cee4gh" target="_blank" rel="noopener">See my work on GitHub — github.com/cee4gh</a>
+        </div>
+      </article>
+    </div>
+  </section>
+
+  <!-- MORE PROJECTS -->
+  <section id="projects">
+    <div class="wrap reveal">
+      <div class="sec-head"><span class="num">03</span><h2>More lab work</h2></div>
+      <div class="proj-grid">
+        <article class="proj-card">
+          <h3>Home Lab — Penetration Testing &amp; SIEM Triage</h3>
+          <p>A virtual environment of virtual machines where I practice penetration testing and SIEM triage on my own network — generating real alerts, then working them the way a SOC analyst would: check the account, the source, and the event detail before deciding what it is.</p>
+          <div class="tags"><span>VirtualBox</span><span>Virtual Machines</span><span>SIEM Triage</span><span>Penetration Testing</span><span>PowerShell</span></div>
+        </article>
+        <article class="proj-card">
+          <h3>Vulnerability Scanning with Nessus</h3>
+          <p>I run Nessus scans across the lab network — usually credentialed scans, which see deeper than a network-only scan — then work through the findings and remediate the ones that could pose a real threat to the network.</p>
+          <div class="tags"><span>Nessus</span><span>Credentialed Scanning</span><span>Remediation</span><span>Risk Prioritization</span></div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- SKILLS -->
+  <section id="skills">
+    <div class="wrap reveal">
+      <div class="sec-head"><span class="num">04</span><h2>Skills</h2></div>
+      <div class="skill-grid">
+        <div class="skill-group">
+          <h3><span class="tick" aria-hidden="true"></span>SIEM &amp; Detection</h3>
+          <ul>
+            <li>Microsoft Sentinel <b>Azure</b></li>
+            <li>KQL queries &amp; log hunting <b>Log Analytics</b></li>
+            <li>Windows Security Events <b>4625 · 4624</b></li>
+            <li>Failed-login triage <b>SubStatus codes</b></li>
+            <li>Microsoft Defender <b>Endpoint alerts</b></li>
+          </ul>
+        </div>
+        <div class="skill-group">
+          <h3><span class="tick" aria-hidden="true"></span>Vulnerability Management</h3>
+          <ul>
+            <li>Nessus scanning <b>Credentialed</b></li>
+            <li>Finding analysis <b>Severity &amp; risk</b></li>
+            <li>Remediation <b>Hands-on</b></li>
+            <li>Threat, vulnerability &amp; risk <b>Core concepts</b></li>
+          </ul>
+        </div>
+        <div class="skill-group">
+          <h3><span class="tick" aria-hidden="true"></span>Systems &amp; Tools</h3>
+          <ul>
+            <li>Azure Arc &amp; Monitor Agent <b>AMA / DCR</b></li>
+            <li>VirtualBox virtualization <b>Windows 10 VMs</b></li>
+            <li>PowerShell <b>Scripting</b></li>
+            <li>Linux &amp; SQL <b>Google cert training</b></li>
+          </ul>
+        </div>
+        <div class="skill-group">
+          <h3><span class="tick" aria-hidden="true"></span>Security Practice</h3>
+          <ul>
+            <li>Phishing detection <b>Awareness training</b></li>
+            <li>Incident triage <b>Severity first</b></li>
+            <li>Alert investigation <b>Who · when · where · why</b></li>
+            <li>Security awareness teaching <b>Non-technical audiences</b></li>
+          </ul>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- EXPERIENCE -->
+  <section id="experience">
+    <div class="wrap reveal">
+      <div class="sec-head"><span class="num">05</span><h2>Experience</h2></div>
+      <div class="timeline">
+        <article class="job">
+          <span class="when">ONGOING</span>
+          <h3>Cybersecurity Awareness Trainer</h3>
+          <p class="org">Presbyterian Church of Ghana — Queens Congregation, New York</p>
+          <ul>
+            <li>Teach church members how to stay safe online in plain, practical sessions.</li>
+            <li>Train members to spot phishing emails, avoid opening suspicious attachments, and protect sensitive information on social media and other platforms that ask for it.</li>
+          </ul>
+        </article>
+        <article class="job">
+          <span class="when">2024 — PRESENT</span>
+          <h3>Volunteer Contributor</h3>
+          <p class="org">ISACA Global Volunteer Pool</p>
+          <ul>
+            <li>Help build questions used to train people in cybersecurity.</li>
+            <li>Give input on how today's global threats in cyberspace are developing, as questions come in from the pool.</li>
+          </ul>
+        </article>
+        <article class="job">
+          <span class="when">ONGOING</span>
+          <h3>Home Lab — Security Operations Practice</h3>
+          <p class="org">Self-directed lab, New York</p>
+          <ul>
+            <li>Built and run a virtual lab for penetration testing and SIEM triage, including the Microsoft Sentinel project above.</li>
+            <li>Run credentialed Nessus scans and remediate findings; work alerts and use PowerShell as part of day-to-day lab practice.</li>
+          </ul>
+        </article>
+        <article class="job">
+          <span class="when">CURRENT ROLE</span>
+          <h3>Permit Inspection — Pilot Program Team Member</h3>
+          <p class="org">New York</p>
+          <ul>
+            <li>Assigned with colleagues to a pilot program inspecting permits and linking each permit to the new code associated with it — work where accuracy matters, because a wrong code can lead to a fine.</li>
+            <li>With one other colleague, figured out the new process quicker than was required, ahead of the team's expected timeline.</li>
+          </ul>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- EDUCATION -->
+  <section id="education">
+    <div class="wrap reveal">
+      <div class="sec-head"><span class="num">06</span><h2>Education &amp; staying current</h2></div>
+      <div class="two-col">
+        <div class="panel">
+          <h3>Education</h3>
+          <p class="degree">B.S., Computer Information Systems</p>
+          <p>Specialization in <strong>Cybersecurity</strong> · Graduated 2020</p>
+          <p>The degree covered the foundations I still build on in the lab: networking, systems, and security — the same ground my certifications and Sentinel work sit on.</p>
+        </div>
+        <div class="panel">
+          <h3>How I stay current</h3>
+          <p><strong>Daily:</strong> I listen to cybersecurity podcasts almost every day to keep up with new threats and how the field is moving.</p>
+          <p><strong>Right now:</strong> Completing CertMaster CE to renew my CompTIA Security+, and practicing SOC triage in my Sentinel home lab — failed logins today, alert rules next.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- CONTACT -->
+  <div class="wrap">
+    <div class="contact-band reveal" id="contact">
+      <h2>Let's talk about a SOC role</h2>
+      <p>I'm looking for SOC Analyst opportunities. I'm available weekends, and on weekdays after 4pm ET. The fastest ways to reach me:</p>
+      <div class="contact-list">
+        <a href="tel:+19294100247"><span class="lbl">Phone</span> 929-410-0247</a>
+        <a href="mailto:sibiri.yakubu96@gmail.com"><span class="lbl">Email</span> sibiri.yakubu96@gmail.com</a>
+        <a href="https://github.com/cee4gh" target="_blank" rel="noopener"><span class="lbl">GitHub</span> github.com/cee4gh</a>
+        <a href="https://www.linkedin.com/in/sibiri-yakubu-485b6b27" target="_blank" rel="noopener"><span class="lbl">LinkedIn</span> linkedin.com/in/sibiri-yakubu-485b6b27</a>
+        <span class="plain"><span class="lbl">Location</span> New York, NY</span>
+        <span class="plain"><span class="lbl">Focus</span> SOC Analyst · Security Operations</span>
+      </div>
+    </div>
+  </div>
+</main>
+
+<footer>
+  <div class="wrap">
+    <span>© 2026 Sibiri Yakubu</span>
+    <span>New York, NY</span>
+    <span>Security+ · ISC2 CC · Google Cybersecurity</span>
+  </div>
+</footer>
+
+<div class="toast" id="toast" role="status" aria-live="polite">Copied</div>
+
+<script>
+(function(){
+  var toast = document.getElementById('toast');
+  var timer = null;
+  function showToast(msg){
+    toast.textContent = msg;
+    toast.classList.add('show');
+    clearTimeout(timer);
+    timer = setTimeout(function(){ toast.classList.remove('show'); }, 2200);
+  }
+  function copyText(text, msg){
+    function done(){ showToast(msg); }
+    if (navigator.clipboard && navigator.clipboard.writeText){
+      navigator.clipboard.writeText(text).then(done, function(){ fallback(); });
+    } else { fallback(); }
+    function fallback(){
+      var ta = document.createElement('textarea');
+      ta.value = text; ta.style.position = 'fixed'; ta.style.opacity = '0';
+      document.body.appendChild(ta); ta.select();
+      try { document.execCommand('copy'); done(); } catch(e){ showToast('Copy failed — long-press to copy'); }
+      document.body.removeChild(ta);
+    }
+  }
+  document.getElementById('copyEmailBtn').addEventListener('click', function(){
+    copyText('sibiri.yakubu96@gmail.com', 'Email copied — sibiri.yakubu96@gmail.com');
+  });
+  var copyBtns = document.querySelectorAll('.copy-btn');
+  for (var i = 0; i < copyBtns.length; i++){
+    copyBtns[i].addEventListener('click', function(){
+      var el = document.getElementById(this.getAttribute('data-copy'));
+      if (el) copyText(el.textContent, 'KQL query copied');
+    });
+  }
+
+  /* Reveal on scroll (subtle, respects reduced motion) */
+  var reduced = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+  var reveals = document.querySelectorAll('.reveal');
+  if (!reduced && 'IntersectionObserver' in window){
+    var io = new IntersectionObserver(function(entries){
+      entries.forEach(function(e){
+        if (e.isIntersecting){ e.target.classList.add('in'); io.unobserve(e.target); }
+      });
+    }, { threshold: 0.08 });
+    reveals.forEach(function(el){ io.observe(el); });
+  } else {
+    reveals.forEach(function(el){ el.classList.add('in'); });
+  }
+
+  /* Active nav link */
+  var links = document.querySelectorAll('.topbar a[href^="#"]');
+  var sections = [];
+  links.forEach(function(l){
+    var target = document.querySelector(l.getAttribute('href'));
+    if (target) sections.push({ link: l, el: target });
+  });
+  if ('IntersectionObserver' in window && sections.length){
+    var navIO = new IntersectionObserver(function(entries){
+      entries.forEach(function(e){
+        if (e.isIntersecting){
+          sections.forEach(function(s){ s.link.classList.toggle('active', s.el === e.target); });
+        }
+      });
+    }, { rootMargin: '-30% 0px -60% 0px' });
+    sections.forEach(function(s){ navIO.observe(s.el); });
+  }
+})();
+</script>
+
+
+</body></html>
