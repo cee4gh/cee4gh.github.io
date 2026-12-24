@@ -463,6 +463,12 @@
           <p><a href="https://github.com/cee4gh/defender-firewall-home-lab" target="_blank" rel="noopener">github.com/cee4gh/defender-firewall-home-lab</a></p>
           <div class="tags"><span>Microsoft Defender</span><span>Windows Firewall</span><span>EICAR Test</span><span>Endpoint Protection</span></div>
         </article>
+        <article class="proj-card">
+          <h3>Splunk Enterprise SIEM — Home Lab</h3>
+          <p>Installed Splunk Enterprise 10.9 on Windows and connected the Application, Security, and System event logs — 56,326 events indexed at the first search. I practise SPL searches (stats, timechart) on successful and failed logons (Event IDs 4624 and 4625), and proved the detection end to end: a deliberate wrong-password attempt at the lock screen was caught as Event 4625 and read field by field — Logon Type 2, Status 0xC000006D.</p>
+          <p><a href="https://github.com/cee4gh/splunk-home-lab" target="_blank" rel="noopener">github.com/cee4gh/splunk-home-lab</a></p>
+          <div class="tags"><span>Splunk Enterprise</span><span>SPL</span><span>Windows Event Logs</span><span>Log Analysis</span></div>
+        </article>
       </div>
     </div>
   </section>
@@ -476,6 +482,7 @@
           <h3><span class="tick" aria-hidden="true"></span>SIEM &amp; Detection</h3>
           <ul>
             <li>Microsoft Sentinel <b>Azure</b></li>
+            <li>Splunk Enterprise <b>SPL searches &amp; log analysis</b></li>
             <li>KQL queries &amp; log hunting <b>Log Analytics</b></li>
             <li>Windows Security Events <b>4625 · 4624</b></li>
             <li>Failed-login triage <b>SubStatus codes</b></li>
